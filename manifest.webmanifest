@@ -1,10 +1,10 @@
 {
-  "name": "Fisch Wiki 2.0 VI EN",
+  "name": "Fisch Wiki 5.0 VI-EN",
   "short_name": "Fisch Wiki",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#071522",
-  "theme_color": "#071c2c",
+  "background_color": "#071b2c",
+  "theme_color": "#071b2c",
   "icons": [
     {
       "src": "assets/icon-192.png",
