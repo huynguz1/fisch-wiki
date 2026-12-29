@@ -1,12 +1,5 @@
-FISCH WIKI — VIỆT / ENGLISH — PWA
-
-CÀI TRÊN IPHONE XS MAX:
-1) Giải nén ZIP.
-2) Đưa TOÀN BỘ nội dung thư mục lên hosting HTTPS (GitHub Pages, Netlify...).
-3) Mở URL HTTPS bằng Safari trên iPhone.
-4) Chia sẻ > Thêm vào Màn hình chính > Thêm.
-
-LƯU Ý QUAN TRỌNG:
-- Đây là bản wiki khởi tạo song ngữ, có tìm kiếm và các danh mục Fish/Rods/Locations/Baits/Mechanics/Guides.
-- Fisch thường xuyên cập nhật. Dữ liệu hiện tại là mẫu khởi tạo, KHÔNG phải danh mục hoàn chỉnh hay dữ liệu live. Kiểm tra Bestiary/game trước khi dựa vào điều kiện, tọa độ, giá và chỉ số.
-- Không liên kết chính thức với Roblox hoặc Fisch.
+FISCH WIKI 2.0 — VI/EN PWA
+Upload every file and folder in this package to the ROOT of GitHub repository huynguz1/fisch-wiki (overwrite index.html, data.js, manifest.webmanifest, sw.js; upload assets folder).
+Then GitHub > Settings > Pages > Deploy from branch > main > /(root) > Save.
+Open https://huynguz1.github.io/fisch-wiki/ in Safari > Share > Add to Home Screen.
+This is a starter wiki, not a complete live database. Verify patch-sensitive details in game and the linked community wiki.

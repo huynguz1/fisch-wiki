@@ -1,6 +1,54 @@
 window.FISCH_DATA = {
   "fish": [
     {
+      "name": "Furred Salmon",
+      "vi": "Cá hồi lông",
+      "rarity": "Frozen Furnace",
+      "rarity_vi": "Frozen Furnace",
+      "location": "Frozen Furnace",
+      "location_vi": "Frozen Furnace",
+      "bait": "Check Bestiary",
+      "bait_vi": "Kiểm tra Bestiary",
+      "note": "Listed in the Frozen Furnace update guide; confirm exact catch conditions in-game.",
+      "note_vi": "Có trong hướng dẫn Frozen Furnace; xác minh điều kiện câu chính xác trong game."
+    },
+    {
+      "name": "Furred Trout",
+      "vi": "Cá hồi Trout có lông",
+      "rarity": "Frozen Furnace",
+      "rarity_vi": "Frozen Furnace",
+      "location": "Frozen Furnace",
+      "location_vi": "Frozen Furnace",
+      "bait": "Check Bestiary",
+      "bait_vi": "Kiểm tra Bestiary",
+      "note": "Listed in the Frozen Furnace update guide; confirm exact catch conditions in-game.",
+      "note_vi": "Có trong hướng dẫn Frozen Furnace; xác minh điều kiện câu chính xác trong game."
+    },
+    {
+      "name": "Merrylight Whale",
+      "vi": "Cá voi Merrylight",
+      "rarity": "Limited",
+      "rarity_vi": "Giới hạn",
+      "location": "Merrylight Meadow",
+      "location_vi": "Merrylight Meadow",
+      "bait": "Check Bestiary",
+      "bait_vi": "Kiểm tra Bestiary",
+      "note": "Added in the December 25 Merrylight Meadow update.",
+      "note_vi": "Được thêm trong bản cập nhật Merrylight Meadow ngày 25/12."
+    },
+    {
+      "name": "Twinkling Shark",
+      "vi": "Cá mập Twinkling",
+      "rarity": "Limited",
+      "rarity_vi": "Giới hạn",
+      "location": "Merrylight Meadow",
+      "location_vi": "Merrylight Meadow",
+      "bait": "Check Bestiary",
+      "bait_vi": "Kiểm tra Bestiary",
+      "note": "Added in the December 25 Merrylight Meadow update.",
+      "note_vi": "Được thêm trong bản cập nhật Merrylight Meadow ngày 25/12."
+    },
+    {
       "name": "Bluefin Tuna",
       "vi": "Cá ngừ vây xanh",
       "rarity": "Legendary",
@@ -9,8 +57,8 @@ window.FISCH_DATA = {
       "location_vi": "Đại dương",
       "bait": "Fish Head",
       "bait_vi": "Đầu cá",
-      "note": "Large ocean fish; check current bestiary for exact weather/time modifiers.",
-      "note_vi": "Cá biển lớn; kiểm tra Bestiary trong game để biết điều kiện thời tiết/giờ chính xác."
+      "note": "Starter reference entry; verify current preferences in the in-game Bestiary.",
+      "note_vi": "Mục tham khảo khởi tạo; xác minh sở thích hiện tại trong Bestiary."
     },
     {
       "name": "Great White Shark",
@@ -21,96 +69,90 @@ window.FISCH_DATA = {
       "location_vi": "Đại dương",
       "bait": "Fish Head",
       "bait_vi": "Đầu cá",
-      "note": "High-value predator; conditions can change with updates.",
-      "note_vi": "Cá săn mồi giá trị cao; điều kiện có thể thay đổi theo bản cập nhật."
-    },
-    {
-      "name": "Megalodon",
-      "vi": "Cá Megalodon",
-      "rarity": "Exotic",
-      "rarity_vi": "Ngoại lai",
-      "location": "Megalodon Hunt",
-      "location_vi": "Sự kiện săn Megalodon",
-      "bait": "Shark Head",
-      "bait_vi": "Đầu cá mập",
-      "note": "Event encounter; verify active hunt and current requirements.",
-      "note_vi": "Xuất hiện trong sự kiện; kiểm tra cuộc săn và yêu cầu hiện hành."
-    },
-    {
-      "name": "Whale Shark",
-      "vi": "Cá nhám voi",
-      "rarity": "Mythical",
-      "rarity_vi": "Thần thoại",
-      "location": "Ocean",
-      "location_vi": "Đại dương",
-      "bait": "Shrimp",
-      "bait_vi": "Tôm",
-      "note": "Check current bestiary for exact preferences.",
-      "note_vi": "Tra Bestiary hiện tại để xem sở thích chính xác."
-    },
-    {
-      "name": "Colossal Squid",
-      "vi": "Mực khổng lồ",
-      "rarity": "Mythical",
-      "rarity_vi": "Thần thoại",
-      "location": "Ocean / special areas",
-      "location_vi": "Đại dương / khu vực đặc biệt",
-      "bait": "Squid",
-      "bait_vi": "Mực",
-      "note": "Rare catch; exact conditions are version-dependent.",
-      "note_vi": "Cá hiếm; điều kiện cụ thể phụ thuộc phiên bản."
+      "note": "Starter reference entry; verify current conditions in the in-game Bestiary.",
+      "note_vi": "Mục tham khảo khởi tạo; xác minh điều kiện hiện tại trong Bestiary."
     }
   ],
   "rods": [
+    {
+      "name": "Black Fairy",
+      "vi": "Black Fairy",
+      "tier": "Quest rod",
+      "tier_vi": "Cần nhiệm vụ",
+      "stats": "108% Lure · 288% Luck · 0.18 Control · 28% Resilience · Infinite kg",
+      "stats_vi": "108% Lure · 288% Luck · 0.18 Control · 28% Resilience · Vô hạn kg",
+      "note": "Venue Encore guide lists Draven's riddle questline; later stages apply. Check current NPC clues.",
+      "note_vi": "Hướng dẫn Venue Encore ghi nhiệm vụ câu đố của Draven; có các giai đoạn sau. Kiểm tra gợi ý NPC hiện tại."
+    },
+    {
+      "name": "Xorcist",
+      "vi": "Xorcist",
+      "tier": "Quest rod",
+      "tier_vi": "Cần nhiệm vụ",
+      "stats": "75% Lure · 200% Luck · 0.08 Control · 25% Resilience · Infinite kg",
+      "stats_vi": "75% Lure · 200% Luck · 0.08 Control · 25% Resilience · Vô hạn kg",
+      "note": "Venue Encore guide lists Ken Carson's multi-stage quest.",
+      "note_vi": "Hướng dẫn Venue Encore ghi chuỗi nhiệm vụ nhiều giai đoạn của Ken Carson."
+    },
+    {
+      "name": "Record Breaker",
+      "vi": "Record Breaker",
+      "tier": "Quest rod",
+      "tier_vi": "Cần nhiệm vụ",
+      "stats": "70% Lure · 227% Luck · Infinite kg",
+      "stats_vi": "70% Lure · 227% Luck · Vô hạn kg",
+      "note": "Tryce questline; World Tour while Locked In at seven locations is part of the unlock.",
+      "note_vi": "Nhiệm vụ Tryce; World Tour trong trạng thái Locked In tại bảy địa điểm là một phần mở khóa."
+    },
     {
       "name": "Carbon Rod",
       "vi": "Cần Carbon",
       "tier": "Early game",
       "tier_vi": "Đầu game",
-      "stats": "Beginner-friendly",
-      "stats_vi": "Dễ dùng cho người mới",
-      "note": "A practical early progression rod.",
-      "note_vi": "Cần câu phù hợp giai đoạn đầu."
+      "stats": "Lure 15% · Price 2,000 C$",
+      "stats_vi": "Lure 15% · Giá 2.000 C$",
+      "note": "Cost-effective early progression rod at Moosewood.",
+      "note_vi": "Cần câu đầu game tiết kiệm chi phí tại Moosewood."
     },
     {
-      "name": "Trident Rod",
-      "vi": "Cần Trident",
-      "tier": "Mid-game",
-      "tier_vi": "Giữa game",
-      "stats": "Strong progression option",
-      "stats_vi": "Lựa chọn nâng cấp tốt",
-      "note": "Unlock requirements and stats may change; verify in-game.",
-      "note_vi": "Yêu cầu mở khóa và chỉ số có thể thay đổi; hãy kiểm tra trong game."
-    },
-    {
-      "name": "Rod of the Depths",
-      "vi": "Cần Rod of the Depths",
-      "tier": "Late-game",
+      "name": "Great Dreamer Rod",
+      "vi": "Great Dreamer Rod",
+      "tier": "Late game",
       "tier_vi": "Cuối game",
-      "stats": "Advanced rod",
-      "stats_vi": "Cần câu nâng cao",
-      "note": "Requires progression in The Depths; check current unlock steps.",
-      "note_vi": "Cần tiến trình tại The Depths; kiểm tra các bước mở khóa mới nhất."
+      "stats": "500,000 C$ · extra fish every 3rd catch (wiki guide)",
+      "stats_vi": "500.000 C$ · thêm cá mỗi lần bắt thứ 3 (theo wiki)",
+      "note": "Late-game money/XP option listed by the rod guide; compare with your own setup.",
+      "note_vi": "Lựa chọn farm tiền/XP cuối game theo hướng dẫn cần câu; hãy so sánh với build của bạn."
     },
     {
-      "name": "Heaven's Rod",
-      "vi": "Cần Heaven's Rod",
-      "tier": "Late-game",
-      "tier_vi": "Cuối game",
-      "stats": "High-end rod",
-      "stats_vi": "Cần câu cấp cao",
-      "note": "Check current location, price and requirements before traveling.",
-      "note_vi": "Kiểm tra vị trí, giá và yêu cầu trước khi đi."
+      "name": "Fallen Divinity",
+      "vi": "Fallen Divinity",
+      "tier": "Frozen Furnace",
+      "tier_vi": "Frozen Furnace",
+      "stats": "New rod in December 20 Frozen Furnace update",
+      "stats_vi": "Cần mới trong bản cập nhật Frozen Furnace ngày 20/12",
+      "note": "Check current in-game stats and unlock steps; not fully transcribed in this edition.",
+      "note_vi": "Kiểm tra chỉ số và bước mở khóa trong game; bản này chưa chép đầy đủ."
     },
     {
-      "name": "Oscar's Rod",
-      "vi": "Cần Oscar",
-      "tier": "Special",
-      "tier_vi": "Đặc biệt",
-      "stats": "Specialized rod",
-      "stats_vi": "Cần câu chuyên dụng",
-      "note": "Use the in-game rod stats to compare for your target farm.",
-      "note_vi": "So sánh chỉ số trong game theo mục tiêu farm."
+      "name": "Gemstone Rod",
+      "vi": "Gemstone Rod",
+      "tier": "Frozen Furnace",
+      "tier_vi": "Frozen Furnace",
+      "stats": "New rod in December 20 Frozen Furnace update",
+      "stats_vi": "Cần mới trong bản cập nhật Frozen Furnace ngày 20/12",
+      "note": "Check current in-game stats and unlock steps.",
+      "note_vi": "Kiểm tra chỉ số và bước mở khóa trong game."
+    },
+    {
+      "name": "Rod of The Nevermoor",
+      "vi": "Rod of The Nevermoor",
+      "tier": "Frozen Furnace",
+      "tier_vi": "Frozen Furnace",
+      "stats": "New rod in December 20 Frozen Furnace update",
+      "stats_vi": "Cần mới trong bản cập nhật Frozen Furnace ngày 20/12",
+      "note": "Check current in-game stats and unlock steps.",
+      "note_vi": "Kiểm tra chỉ số và bước mở khóa trong game."
     }
   ],
   "locations": [
@@ -123,108 +165,88 @@ window.FISCH_DATA = {
       "desc_vi": "Khu trung tâm khởi đầu, có cửa hàng và nhiệm vụ đầu game."
     },
     {
-      "name": "Roslit Bay",
-      "vi": "Vịnh Roslit",
-      "type": "Island",
-      "type_vi": "Đảo",
-      "desc": "Explore the bay and nearby fishing areas.",
-      "desc_vi": "Khám phá vịnh và các điểm câu lân cận."
-    },
-    {
-      "name": "Sunstone Island",
-      "vi": "Đảo Sunstone",
-      "type": "Island",
-      "type_vi": "Đảo",
-      "desc": "A progression destination with its own fishing areas.",
-      "desc_vi": "Khu vực tiến trình với các điểm câu riêng."
-    },
-    {
       "name": "The Depths",
-      "vi": "Vực Sâu",
+      "vi": "The Depths",
       "type": "Special area",
       "type_vi": "Khu vực đặc biệt",
       "desc": "Advanced area reached through progression and access requirements.",
       "desc_vi": "Khu vực nâng cao, cần hoàn thành điều kiện để vào."
     },
     {
-      "name": "Living Garden",
-      "vi": "Khu Vườn Sự Sống",
-      "type": "Special area",
-      "type_vi": "Khu vực đặc biệt",
-      "desc": "Special fishing zone; event and catch conditions may vary.",
-      "desc_vi": "Khu câu đặc biệt; điều kiện sự kiện và cá có thể thay đổi."
+      "name": "Frozen Furnace",
+      "vi": "Frozen Furnace",
+      "type": "December 2026 update",
+      "type_vi": "Bản cập nhật tháng 12/2026",
+      "desc": "A new cave in Northern Expedition; cold protection and drill progression are part of the update.",
+      "desc_vi": "Hang động mới tại Northern Expedition; cần chống lạnh và tiến trình dùng máy khoan."
     },
     {
-      "name": "Above the Clouds",
-      "vi": "Above the Clouds",
-      "type": "Special area",
-      "type_vi": "Khu vực đặc biệt",
-      "desc": "A high-altitude area; check current access route and coordinates.",
-      "desc_vi": "Khu vực trên cao; kiểm tra đường vào và tọa độ hiện tại."
+      "name": "Merrylight Meadow",
+      "vi": "Merrylight Meadow",
+      "type": "December 25 update",
+      "type_vi": "Bản cập nhật 25/12",
+      "desc": "New Northstar Express stop, always night, with limited bestiary and a new rod.",
+      "desc_vi": "Trạm dừng mới của Northstar Express, luôn ban đêm, có Bestiary giới hạn và cần câu mới."
+    },
+    {
+      "name": "Underground Music Venue",
+      "vi": "Underground Music Venue",
+      "type": "Venue Encore",
+      "type_vi": "Venue Encore",
+      "desc": "Venue entrance guide gives coordinates around 1302, -701, 1604 via Crystal Cove; check pedestal prompt as requirements can change.",
+      "desc_vi": "Hướng dẫn lối vào ghi tọa độ khoảng 1302, -701, 1604 qua Crystal Cove; kiểm tra dòng yêu cầu trên bệ vì có thể đổi."
     }
   ],
   "baits": [
     {
-      "name": "Worm",
-      "vi": "Giun",
-      "use": "General-purpose early bait",
-      "use_vi": "Mồi phổ thông đầu game"
-    },
-    {
       "name": "Fish Head",
       "vi": "Đầu cá",
-      "use": "Useful for predator-type fish",
-      "use_vi": "Hữu ích với cá săn mồi"
-    },
-    {
-      "name": "Shrimp",
-      "vi": "Tôm",
-      "use": "Used by several fish preferences",
-      "use_vi": "Được nhiều loài cá ưa thích"
+      "use": "Often useful for predator-type fish; check target Bestiary.",
+      "use_vi": "Thường hữu ích với cá săn mồi; kiểm tra Bestiary của cá mục tiêu."
     },
     {
       "name": "Golden Shrimp",
       "vi": "Tôm vàng",
-      "use": "Special bait; verify current source",
-      "use_vi": "Mồi đặc biệt; kiểm tra nguồn kiếm hiện tại"
+      "use": "Special bait; source and availability can change.",
+      "use_vi": "Mồi đặc biệt; nguồn kiếm và khả năng xuất hiện có thể thay đổi."
     },
     {
-      "name": "Truffle Worm",
-      "vi": "Giun Truffle",
-      "use": "Rare bait used for specific high-rarity catches",
-      "use_vi": "Mồi hiếm dùng cho một số cá độ hiếm cao"
+      "name": "Ice Flakes",
+      "vi": "Ice Flakes",
+      "use": "Added in Frozen Furnace update; check Bestiary for exact preferences.",
+      "use_vi": "Được thêm trong Frozen Furnace; tra Bestiary để biết sở thích chính xác."
+    },
+    {
+      "name": "Frozen Larva",
+      "vi": "Frozen Larva",
+      "use": "Used for Permafrost Hydra per Frozen Furnace guide.",
+      "use_vi": "Dùng cho Permafrost Hydra theo hướng dẫn Frozen Furnace."
     }
   ],
   "mechanics": [
     {
       "name": "Enchanting",
       "vi": "Phù phép",
-      "desc": "Use relics at the appropriate altar; check current altar access, costs and enchant pool.",
-      "desc_vi": "Dùng relic tại bàn phù phép phù hợp; kiểm tra đường vào, chi phí và danh sách enchant hiện tại."
+      "desc": "Use relics at Keeper's Altar; available pools depend on relic type.",
+      "desc_vi": "Dùng relic tại Keeper's Altar; nhóm enchant phụ thuộc loại relic."
     },
     {
-      "name": "Appraisal",
-      "vi": "Thẩm định",
-      "desc": "Can alter fish mutations/weight outcomes depending on current game mechanics.",
-      "desc_vi": "Có thể thay đổi đột biến/trọng lượng cá tùy cơ chế hiện tại."
+      "name": "Rod stats",
+      "vi": "Chỉ số cần câu",
+      "desc": "Lure Speed, Luck, Control, Resilience and Max Kg affect fishing performance.",
+      "desc_vi": "Lure Speed, Luck, Control, Resilience và Max Kg ảnh hưởng hiệu quả câu."
     },
     {
-      "name": "Weather & time",
-      "vi": "Thời tiết & thời gian",
-      "desc": "Some fish have specific weather, season or time preferences; use the in-game bestiary.",
-      "desc_vi": "Một số loài có yêu cầu thời tiết, mùa hoặc giờ; tra Bestiary trong game."
+      "name": "Perfect Catch",
+      "vi": "Perfect Catch",
+      "desc": "Perfect catches give 10 C$ and multiply XP by 1.5x according to the rod guide.",
+      "desc_vi": "Perfect Catch cho thêm 10 C$ và nhân XP 1,5 lần theo hướng dẫn cần câu."
     },
     {
-      "name": "Mutations",
-      "vi": "Đột biến",
-      "desc": "Mutation multipliers and event availability are update-sensitive.",
-      "desc_vi": "Hệ số đột biến và sự kiện thay đổi theo cập nhật."
-    },
-    {
-      "name": "Bestiary",
-      "vi": "Sổ sinh vật",
-      "desc": "Track discovered fish and inspect each entry for habitat and preferences.",
-      "desc_vi": "Theo dõi cá đã khám phá và xem môi trường sống/sở thích của từng loài."
+      "name": "Keeperbound Affixes",
+      "vi": "Keeperbound Affixes",
+      "desc": "December 27 update added Keeperbound affixes for seasonal relics from Fish Fright 3 and Fischmas 3.",
+      "desc_vi": "Bản cập nhật 27/12 thêm Keeperbound affixes cho relic mùa từ Fish Fright 3 và Fischmas 3."
     }
   ]
 };
