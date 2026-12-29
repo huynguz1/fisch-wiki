@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071c2c"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Fisch Wiki">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<title>Fisch Wiki · VI / EN</title>
+<style>
+:root{--bg:#071522;--panel:#10283a;--panel2:#15354a;--line:#28546a;--aqua:#55e0d2;--gold:#f5cf75;--txt:#effaff;--muted:#a8c4d2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#15516a 0,#0a2639 42%,var(--bg) 100%);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:calc(env(safe-area-inset-top) + 14px) 17px 12px;max-width:760px;margin:auto}
+.brand{display:flex;align-items:center;gap:11px}.brand img{width:48px;height:48px}.brand h1{font-size:22px;margin:0}.brand p{margin:3px 0 0;color:var(--muted);font-size:11px;letter-spacing:1px}
+.lang{margin-left:auto;border:1px solid var(--line);background:#102b3e;color:var(--aqua);padding:9px 11px;border-radius:12px;font-weight:700}
+main{max-width:760px;margin:auto;padding:0 14px 100px}
+.search{display:flex;gap:8px;margin:14px 0}.search input{width:100%;padding:14px 15px;border-radius:14px;border:1px solid var(--line);background:#0e2638;color:white;font-size:15px;outline:none}
+.hero{padding:17px;border:1px solid #2a6575;border-radius:20px;background:linear-gradient(135deg,#124b5a,#10283a 65%,#192d48);box-shadow:0 14px 35px #0005}
+.hero small{color:var(--aqua);letter-spacing:2px;text-transform:uppercase}.hero h2{font-size:23px;margin:8px 0}.hero p{color:#c1dbe5;font-size:13px;line-height:1.5;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.nav{border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#14354a,#0e2638);padding:14px;text-align:left;color:var(--txt);min-height:92px}
+.nav .ico{font-size:23px}.nav b{display:block;margin-top:7px;font-size:14px}.nav span{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+h3{font-size:18px;margin:22px 2px 10px;color:var(--gold)}
+.list{display:grid;gap:9px}.item{background:#0e2638;border:1px solid #21475b;border-radius:14px;padding:13px}.item-top{display:flex;justify-content:space-between;gap:8px}.item b{font-size:14px}.tag{font-size:10px;color:#071c2c;background:var(--aqua);padding:4px 7px;border-radius:999px;white-space:nowrap;font-weight:800}.item p{margin:7px 0 0;color:#b7ced9;font-size:12px;line-height:1.5}
+.tabs{position:fixed;bottom:0;left:0;right:0;padding:9px 8px calc(env(safe-area-inset-bottom) + 8px);background:#071522ed;border-top:1px solid #25475b;display:flex;justify-content:space-around;backdrop-filter:blur(14px);z-index:3}
+.tabs button{border:0;background:none;color:#91afbf;font-size:10px;padding:5px;min-width:54px}.tabs button.active{color:var(--aqua)}.tabs strong{display:block;font-size:19px;margin-bottom:3px}
+.disclaimer{margin-top:18px;border:1px solid #735b2b;background:#2a2416;color:#e9d9a9;border-radius:13px;padding:12px;font-size:11px;line-height:1.5}
+.empty{color:var(--muted);padding:20px;text-align:center}
+button{cursor:pointer}
+@media(min-width:600px){.grid{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body>
+<header><div class="brand"><img src="assets/icon.svg" alt=""><div><h1>Fisch Wiki</h1><p>VIỆT NAM · ENGLISH</p></div><button class="lang" id="lang">VI / EN</button></div></header>
+<main>
+<div class="search"><input id="q" placeholder="Tìm cá, cần câu, mồi, địa điểm… / Search Fisch Wiki"></div>
+<section id="home">
+<div class="hero"><small>FISCH FIELD GUIDE</small><h2>Khám phá đại dương / Explore the ocean</h2><p>Tra cứu cá, cần câu, mồi, địa điểm và cơ chế game Fisch trên Roblox. Dữ liệu mẫu có ghi chú xác minh — hãy đối chiếu Bestiary trong game sau mỗi bản cập nhật.</p></div>
+<div class="grid">
+<button class="nav" data-tab="fish"><div class="ico">🐟</div><b>Cá / Fish</b><span>Bestiary · Rarity · Bait</span></button>
+<button class="nav" data-tab="rods"><div class="ico">🎣</div><b>Cần câu / Rods</b><span>Stats · Progression</span></button>
+<button class="nav" data-tab="locations"><div class="ico">🗺️</div><b>Địa điểm / Locations</b><span>Islands · Areas</span></button>
+<button class="nav" data-tab="baits"><div class="ico">🪱</div><b>Mồi câu / Baits</b><span>Bait guide</span></button>
+<button class="nav" data-tab="mechanics"><div class="ico">✨</div><b>Cơ chế / Mechanics</b><span>Enchant · Weather · XP</span></button>
+<button class="nav" data-tab="tips"><div class="ico">📘</div><b>Mẹo chơi / Guides</b><span>Beginner · Farming</span></button>
+</div>
+<h3>Tra cứu nhanh / Quick reference</h3><div id="quick" class="list"></div>
+<div class="disclaimer"><b>Lưu ý dữ liệu / Data note:</b> Đây là bản khung wiki song ngữ với dữ liệu khởi tạo. Fisch cập nhật thường xuyên; app không giả vờ là cơ sở dữ liệu đầy đủ hoặc dữ liệu live. Các điều kiện, giá, tọa độ và chỉ số cần được xác minh trước khi dùng.</div>
+</section>
+<section id="results" hidden><h3 id="resultTitle">Danh mục / Category</h3><div id="items" class="list"></div></section>
+</main>
+<nav class="tabs">
+<button class="active" data-tab="home"><strong>⌂</strong>Home</button>
+<button data-tab="fish"><strong>🐟</strong>Fish</button>
+<button data-tab="rods"><strong>🎣</strong>Rods</button>
+<button data-tab="locations"><strong>🗺️</strong>Map</button>
+<button data-tab="mechanics"><strong>✨</strong>Guide</button>
+</nav>
+<script src="data.js"></script><script>
+let lang='vi', current='home';
+const $=id=>document.getElementById(id);
+const labels={fish:['Cá / Fish','Fish / Cá'],rods:['Cần câu / Rods','Rods / Cần câu'],locations:['Địa điểm / Locations','Locations / Địa điểm'],baits:['Mồi câu / Baits','Baits / Mồi câu'],mechanics:['Cơ chế / Mechanics','Mechanics / Cơ chế'],tips:['Mẹo chơi / Guides','Guides / Mẹo chơi']};
+const icons={fish:'🐟',rods:'🎣',locations:'🗺️',baits:'🪱',mechanics:'✨',tips:'📘'};
+function getText(obj,en,vi){return lang==='vi'?(obj[vi]||obj[en]||''):(obj[en]||obj[vi]||'')}
+function records(tab){if(tab==='tips')return [{name:'Beginner route',vi:'Lộ trình người mới',desc:'Start at Moosewood, learn the Bestiary, upgrade your rod and follow quests.',desc_vi:'Bắt đầu ở Moosewood, làm quen Bestiary, nâng cấp cần và theo nhiệm vụ.'},{name:'Money & XP farming',vi:'Farm tiền & XP',desc:'Choose a target fish and compare catch rate, sell value, bait and rod passives.',desc_vi:'Chọn cá mục tiêu, so sánh tốc độ câu, giá bán, mồi và nội tại cần.'}];return (FISCH_DATA[tab]||[]).map(x=>({...x}))}
+function renderList(tab,query=''){current=tab;$('home').hidden=true;$('results').hidden=false;$('resultTitle').textContent=labels[tab]?.[0]||'Search / Tìm kiếm';let arr=records(tab).filter(x=>JSON.stringify(x).toLowerCase().includes(query.toLowerCase()));$('items').innerHTML=arr.length?arr.map(x=>{let name=getText(x,'name','vi');let detail=getText(x,'note','note_vi')||getText(x,'desc','desc_vi')||getText(x,'use','use_vi')||getText(x,'stats','stats_vi')||'';let tag=getText(x,'rarity','rarity_vi')||getText(x,'tier','tier_vi')||getText(x,'type','type_vi')||'';return `<article class="item"><div class="item-top"><b>${name}</b>${tag?`<span class="tag">${tag}</span>`:''}</div><p>${detail}</p>${x.location?`<p>📍 ${getText(x,'location','location_vi')} · 🪱 ${getText(x,'bait','bait_vi')}</p>`:''}</article>`}).join(''):'<div class="empty">Không tìm thấy / No results</div>';document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab))}
+function showHome(){current='home';$('home').hidden=false;$('results').hidden=true;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab==='home'))}
+function search(){let q=$('q').value.trim();if(!q){showHome();return}let all=['fish','rods','locations','baits','mechanics','tips'].flatMap(t=>records(t).map(x=>({...x,_tab:t})));let matches=all.filter(x=>JSON.stringify(x).toLowerCase().includes(q.toLowerCase()));$('home').hidden=true;$('results').hidden=false;$('resultTitle').textContent='Kết quả / Search results';$('items').innerHTML=matches.length?matches.map(x=>`<article class="item"><div class="item-top"><b>${getText(x,'name','vi')}</b><span class="tag">${icons[x._tab]} ${labels[x._tab][0]}</span></div><p>${getText(x,'note','note_vi')||getText(x,'desc','desc_vi')||getText(x,'use','use_vi')||''}</p></article>`).join(''):'<div class="empty">Không tìm thấy / No results</div>'}
+$('q').addEventListener('input',search);
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{let t=b.dataset.tab;if(t==='home')showHome();else renderList(t)}));
+$('lang').addEventListener('click',()=>{lang=lang==='vi'?'en':'vi';$('lang').textContent=lang==='vi'?'VI / EN':'EN / VI';if(current!=='home')renderList(current);else showHome()});
+$('quick').innerHTML=FISCH_DATA.rods.slice(0,3).map(x=>`<article class="item"><b>${x.name}</b><p>${x.stats}</p></article>`).join('');
+if('serviceWorker'in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script></body></html>
